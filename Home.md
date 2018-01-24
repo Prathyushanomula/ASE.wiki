@@ -32,6 +32,10 @@ Brackets Installation
 
 ![](https://github.com/Prathyushanomula/ASE/blob/master/Screenshot%20(12).png)
 
-Android 
+Android Studio Installation
+
 ![](https://github.com/Prathyushanomula/ASE/blob/master/Screenshot%20(18).png)
+
+Node
+
 ![](https://github.com/Prathyushanomula/ASE/blob/master/node_1.PNG)
