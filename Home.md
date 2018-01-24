@@ -2,6 +2,8 @@ Welcome to the ASE wiki
 Github Installation
 ![](https://github.com/Prathyushanomula/ASE/blob/master/Screenshot%20(1).png)
 
+Cloning repository to the local
+
 ![](https://github.com/Prathyushanomula/ASE/blob/master/Screenshot%20(2).png)
 
 GitHub Desktop
