@@ -3,6 +3,7 @@ Github Installation
 ![](https://github.com/Prathyushanomula/ASE/blob/master/Screenshot%20(1).png)
 ![](https://github.com/Prathyushanomula/ASE/blob/master/Screenshot%20(2).png)
 ![](https://github.com/Prathyushanomula/ASE/blob/master/Screenshot%20(3).png)
+GitHub Desktop
 ![](https://github.com/Prathyushanomula/ASE/blob/master/Screenshot%20(4).png)
 ![](https://github.com/Prathyushanomula/ASE/blob/master/Screenshot%20(5).png)
 ![](https://github.com/Prathyushanomula/ASE/blob/master/Screenshot%20(20).png)
